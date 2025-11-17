@@ -13,7 +13,7 @@
     }
     
     header {
-      background-color: #ffe0e5;
+      background-color: #b57d86;
       padding: 1.5rem 2rem;
       position: sticky;
       top: 0;
@@ -32,7 +32,6 @@
       font-size: 1.8rem;
       font-weight: bold;
       color: white;
-      text-decoration: none;
     }
     
     nav {
@@ -43,7 +42,6 @@
     
     nav a {
       color: white;
-      text-decoration: none;
       font-weight: 500;
     }
     
@@ -111,7 +109,7 @@
     .portrait-placeholder {
       width: 150px;
       height: 150px;
-      background-color: #ffe0e5;
+      background-color: #b57d86;
       border-radius: 50%;
       margin: 0 auto 1rem;
       display: flex;
@@ -158,7 +156,7 @@
     .work-image-placeholder {
       width: 100%;
       height: 200px;
-      background-color: #ffe0e5;
+      background-color: #b57d86;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -205,7 +203,6 @@
     
     .footer-links a {
       color: white;
-      text-decoration: none;
     }
     
     .footer-cta {
@@ -216,10 +213,9 @@
     }
     
     .cta-button {
-      background-color: #ffe0e5;
+      background-color: #b57d86;
       color: white;
       padding: 1rem 2.5rem;
-      border: none;
       border-radius: 5px;
       font-size: 1.1rem;
       font-weight: bold;
